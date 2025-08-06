@@ -1,0 +1,1 @@
+Here we built Students record management system in which we Create a Student class with fields like ID, name, marks and Use ArrayList to store student objects and Implement options: Add, View, Update, Delete.
